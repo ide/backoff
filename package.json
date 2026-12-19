@@ -1,6 +1,6 @@
 {
   "name": "@ide/backoff",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Computes truncated exponential backoff intervals with jitter",
   "main": "build/backoff.js",
   "types": "build/backoff.d.ts",
@@ -10,7 +10,7 @@
   "scripts": {
     "clean": "node -e \"require('node:fs').rmSync('build', { recursive: true, force: true })\"",
     "build": "yarn clean && tsc -p tsconfig.build.json",
-    "prepare": "yarn build",
+    "prepack": "yarn build",
     "tsc": "tsc",
     "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test 'src/__tests__/*-test.ts'"
   },
